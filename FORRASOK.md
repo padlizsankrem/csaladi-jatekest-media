@@ -85,3 +85,16 @@ A rövid zenei jelek (például amikor kinyílik egy széf) a `src/client/audio/
 | szef-ketyeg2.mp3 | Gyorsabban ketyeg | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | szef-ketyeg3.mp3 | Az utolsó percek | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | szef-donto.mp3 | Hat ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+
+## A milliós kérdés zenéje
+
+Saját darabok ehhez a játékhoz, egyetlen saját motívumra (D A B F E) építve. A hangszerek hangmintái ugyanazok, a mély zúgást, a lüktetést és
+a telefoncsörgést a `tools/audio/studio/synth.mjs` számolja ki. A rövid jelek az `m` kezdetű fájlok a `src/client/audio/stings` mappában.
+
+| Fájl | Cím | Dallam | Hangminták |
+| --- | --- | --- | --- |
+| millio-csillagarena.mp3 | Csillagaréna | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| millio-elso.mp3 | Az első lépcsők | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| millio-feljebb.mp3 | Egyre feljebb | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| millio-ritka.mp3 | Ritka a levegő | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| millio-utolso.mp3 | Az utolsó kérdés | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
