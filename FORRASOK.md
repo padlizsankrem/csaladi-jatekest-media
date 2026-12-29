@@ -70,3 +70,18 @@ A gyűjtemény CC0 licencű, vagyis bármire szabadon használható.
 | kisjezus-jazz.mp3 | A kis Jézus megszületett | jazztrió | magyar népdal (közkincs) | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | titokzatos.mp3 | Ó, gyönyörű szép, titokzatos éj | hagyományos | erdélyi kézirat, 1844 (közkincs) | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | titokzatos-jazz.mp3 | Ó, gyönyörű szép, titokzatos éj | jazztrió | erdélyi kézirat, 1844 (közkincs) | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+
+## A széf zenéje
+
+Ezek a darabok ehhez a játékhoz készültek, saját dallamokkal. Ugyanazok a hangminták szólalnak meg bennük, mint a magyar dalokban.
+A rövid zenei jelek (például amikor kinyílik egy széf) a `src/client/audio/stings` mappában vannak, és ugyanígy készültek.
+
+| Fájl | Cím | Dallam | Hangminták |
+| --- | --- | --- | --- |
+| szef-labujj.mp3 | Lábujjhegyen | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| szef-mesterkulcs.mp3 | Mesterkulcs | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| szef-huszajto.mp3 | Húsz ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| szef-ketyeg1.mp3 | Ketyeg az óra | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| szef-ketyeg2.mp3 | Gyorsabban ketyeg | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| szef-ketyeg3.mp3 | Az utolsó percek | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| szef-donto.mp3 | Hat ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
