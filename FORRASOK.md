@@ -98,3 +98,27 @@ a telefoncsörgést a `tools/audio/studio/synth.mjs` számolja ki. A rövid jele
 | millio-feljebb.mp3 | Egyre feljebb | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | millio-ritka.mp3 | Ritka a levegő | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | millio-utolso.mp3 | Az utolsó kérdés | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+
+## A Szerencsekerék zenéje
+
+Saját dallamok kis revüzenekarra, és egy keringő, mert ami itt forog, az mégiscsak egy kerék. Ugyanazok a hangminták szólnak. A rövid jelek a
+`w` kezdetű fájlok a `src/client/audio/stings` mappában.
+
+| Fájl | Cím | Dallam | Hangminták |
+| --- | --- | --- | --- |
+| kerek-revu.mp3 | Revü | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| kerek-korhinta.mp3 | Körhinta | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| kerek-betuvadaszat.mp3 | Betűvadászat | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| kerek-utolsokor.mp3 | Az utolsó kör | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+
+## A Csapóajtó zenéje
+
+Saját darabok egyetlen lefelé lépkedő motívumra (E H A Fisz C). A hangszerek hangmintái ugyanazok, a lüktetést és a mély zúgást a
+`tools/audio/studio/synth.mjs` számolja ki. A rövid jelek a `d` kezdetű fájlok.
+
+| Fájl | Cím | Dallam | Hangminták |
+| --- | --- | --- | --- |
+| ajto-otvenemelet.mp3 | Ötven emelet | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| ajto-negyajto.mp3 | Négy ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| ajto-haromajto.mp3 | Három ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| ajto-ketajto.mp3 | Két ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
