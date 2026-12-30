@@ -122,3 +122,13 @@ Saját darabok egyetlen lefelé lépkedő motívumra (E H A Fisz C). A hangszere
 | ajto-negyajto.mp3 | Négy ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | ajto-haromajto.mp3 | Három ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | ajto-ketajto.mp3 | Két ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+
+## A Vetélkedőest zenéje
+
+Egy dallam kétszer: a műsorok között a zenekar csak magának játssza a függöny mögött, a díjátadón pedig teljes erővel, egy hanggal feljebb.
+Ugyanazok a hangminták szólnak, a kottája a `tools/audio/studio/play-night.mjs` fájlban van.
+
+| Fájl | Cím | Dallam | Hangminták |
+| --- | --- | --- | --- |
+| est-szunet.mp3 | A függöny mögött | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| est-dijatado.mp3 | Az est milliomosa | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
