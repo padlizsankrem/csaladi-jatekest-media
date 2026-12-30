@@ -123,6 +123,20 @@ Saját darabok egyetlen lefelé lépkedő motívumra (E H A Fisz C). A hangszere
 | ajto-haromajto.mp3 | Három ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | ajto-ketajto.mp3 | Két ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 
+## A Százból hányan? zenéje
+
+Saját darabok, ugyanazokkal a hangmintákkal; a kottájuk a `tools/audio/studio/play-feud.mjs` fájlban van. A rövid jelek az `f` kezdetű fájlok a
+`src/client/audio/stings` mappában. A közönség hangja (a `c` kezdetű fájlok: taps, éljenzés, nevetés, sóhaj) nem felvétel: a
+`tools/audio/studio/crowd.mjs` számolja ki.
+
+| Fájl | Cím | Dallam | Hangminták |
+| --- | --- | --- | --- |
+| szaz-foglalat.mp3 | Százból hányan? | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| szaz-parbaj.mp3 | Ujjak a gombon | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| szaz-tippek.mp3 | Mit mondanának? | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| szaz-rablas.mp3 | Három X | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| szaz-huszmp.mp3 | Húsz másodperc | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+
 ## A Vetélkedőest zenéje
 
 Egy dallam kétszer: a műsorok között a zenekar csak magának játssza a függöny mögött, a díjátadón pedig teljes erővel, egy hanggal feljebb.
