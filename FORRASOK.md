@@ -118,7 +118,7 @@ Saját darabok egyetlen lefelé lépkedő motívumra (E H A Fisz C). A hangszere
 
 | Fájl | Cím | Dallam | Hangminták |
 | --- | --- | --- | --- |
-| ajto-otvenemelet.mp3 | Ötven emelet | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
+| ajto-ehespolip.mp3 | Éhes polip | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | ajto-negyajto.mp3 | Négy ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | ajto-haromajto.mp3 | Három ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
 | ajto-ketajto.mp3 | Két ajtó | saját szerzemény, közkincsnek szánva | [VSCO 2 CE, CC0](https://github.com/sgossner/VSCO-2-CE) |
